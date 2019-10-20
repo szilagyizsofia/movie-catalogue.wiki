@@ -1,0 +1,2 @@
+# Végpontok
+# Adatmodell
