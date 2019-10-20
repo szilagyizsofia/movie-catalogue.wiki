@@ -1,4 +1,4 @@
 # Tartalom
 1. Követelményanalízis
-2. Tervezés
+2. [[Tervezés|Tervezés]]
 
