@@ -33,3 +33,4 @@
 [[https://github.com/szilagyizsofia/movie-catalogue/blob/master/Untitled.png|alt=octocat]]
 
 # Szekvenciadiagram
+![sequence diagram](https://github.com/szilagyizsofia/movie-catalogue/blob/master/sequencediagram.png)
