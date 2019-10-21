@@ -22,7 +22,7 @@
 * `GET /movies/:id` Film keresése id alapán
 * `POST /movies/add` Film feltöltése 
 * `DELETE /movies/id` Film törlése id alapán
-* `GET /reviews` Értékelések listázása
+* `GET /reviews` Értékelések listázása létrehozás alapján csökkenő sorrendben
 * `GET /reviews/:id` Érrtékelés keresése id alapán
 * `POST /reviews/add` Értékelés feltöltése 
 * `DELETE /reviews/:id` Film törlése id alapán
