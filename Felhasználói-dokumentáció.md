@@ -1,6 +1,6 @@
 ## Telepítés és indítás
 
-* **Telepítés**: Az [Implementációban](../Implementáció#fejlesztőkörnyezet-felállítása) megadottak alapján
+* **Telepítés**: Az [Implementációban](Implementáció#fejlesztőkörnyezet-felállítása) megadottak alapján
 * **Futtatás**: `nmp start` paranccsal, majd `http://localhost:4200`
 
 ## Tartalom
