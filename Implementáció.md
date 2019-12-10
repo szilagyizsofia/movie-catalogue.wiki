@@ -10,3 +10,27 @@
 * Projekt klónozása git clone https://github.com/szilagyizsofia/movie-catalogue.git
 * App indítása: npm start
 ## Könyvtárstruktúra
+- controller
+  - ActorController
+  - DirectorController
+  - MovieController
+  - ReviewController
+  - UserController
+- model
+  - Actor
+  - BaseEntity
+  - Director
+  - Genre
+  - Movie
+  - Review
+  - User
+- repositories
+  - ActorRepository
+  - DirectorRepository
+  - GenreRepository
+  - MovieRepository
+  - ReviewRepository
+  - UserRepository
+- service
+  - MovieService
+  - UserService
